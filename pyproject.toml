@@ -1,5 +1,5 @@
 [project]
-name = "github-chat-mcp"
+name = "iflow-mcp_github-chat-mcp"
 version = "0.1.0"
 authors = [
     {name="Sheing Ng", email="sng@asyncfunc.ai"},
@@ -23,3 +23,6 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 github-chat-mcp = "github_chat_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/github_chat_mcp"]
